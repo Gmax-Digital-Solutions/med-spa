@@ -28,6 +28,7 @@ export function Studio() {
     return (
       <button
         type="button"
+        data-demo-banner=""
         onClick={() => setOpen(true)}
         className="fixed bottom-4 left-4 z-40 lift rounded-press border-2 border-ink bg-white px-4 py-2.5 text-fine font-semibold text-ink"
       >
@@ -38,6 +39,7 @@ export function Studio() {
   return (
     <section
       aria-label="Make it yours"
+      data-demo-banner=""
       data-lenis-prevent=""
       onKeyDown={(e) => e.key === "Escape" && setOpen(false)}
       className="fixed bottom-4 left-4 z-40 max-h-[calc(100dvh-32px)] w-[min(340px,calc(100vw-32px))] overflow-y-auto rounded-panel border-2 border-ink bg-white p-5 text-fine text-ink"
